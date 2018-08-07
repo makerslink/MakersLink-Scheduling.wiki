@@ -1,2 +1,2 @@
 Example image of how it looks in calendar:
-![](https://imgur.com/a/HW141Qb)
+![](https://i.imgur.com/2pmdz3G.png)
